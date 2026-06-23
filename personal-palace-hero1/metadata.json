@@ -1,0 +1,6 @@
+{
+  "name": "Personal Palace Hero",
+  "description": "A high-fidelity recreation of the Personal Palace hero section with dynamic interactive states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
